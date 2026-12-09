@@ -84,7 +84,7 @@ Solo habría que crear otra clase que implemente `PersonRepository` (por ejemplo
 
 ## Vídeo
 
-Enlace al vídeo: PENDIENTE
+Enlace al vídeo: https://youtu.be/NVkPY0L1kmY
 
 ## Cómo he repetido la kata
 
